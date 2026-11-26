@@ -10,9 +10,9 @@
 <p align="center">
   <a href="https://shanxisaide.com/s/file">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/ad5fe16626d8dec8fcb7da6b.gif" />
-      <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/4e5cec5f5022a4f397358fe4.gif" />
-      <img alt="Download Fortnite Cheats" src="https://designreadme.top/assets/4e5cec5f5022a4f397358fe4.gif" width="214" height="46" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/fb3422edfad806a3eb419400.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/b1aab647cd87196c57b07f86.png" />
+      <img alt="Download Fortnite Cheats" src="https://designreadme.top/assets/b1aab647cd87196c57b07f86.png" width="239" height="50" />
     </picture>
   </a>
 </p>
